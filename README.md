@@ -5,4 +5,5 @@
 
 - 라이브: https://st-cardnews.vercel.app
 - 배포: Vercel 정적 배포 (`vercel.json`: `cleanUrls`)
-- 구성: `index.html` 단일 파일 (외부 CDN: Google Fonts/Pretendard, 인라인 SVG 아이콘)
+- 구성: `index.html` 단일 파일 (외부 CDN: Google Fonts/Pretendard, 인라인 SVG 아이콘, QR 생성 시에만 `qrcode-generator@1.4.4` 지연 로드)
+- 무료 도구 8종: 전체 장 ZIP 저장(순수 JS ZIP 빌더) · QR 코드 생성기 · 블로그 SEO 포스팅 구조 · 마케팅 페르소나 · SNS 채널명 · 음악 프롬프트(Suno·Udio) · 파비콘 생성기 · 간이 맞춤법·띄어쓰기 교정기
